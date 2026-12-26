@@ -1,0 +1,14 @@
+C:\Users\Gabi\Documents\pokemon\pokemon\bin\Debug\net10.0\pokemon.exe
+C:\Users\Gabi\Documents\pokemon\pokemon\bin\Debug\net10.0\pokemon.deps.json
+C:\Users\Gabi\Documents\pokemon\pokemon\bin\Debug\net10.0\pokemon.runtimeconfig.json
+C:\Users\Gabi\Documents\pokemon\pokemon\bin\Debug\net10.0\pokemon.dll
+C:\Users\Gabi\Documents\pokemon\pokemon\bin\Debug\net10.0\pokemon.pdb
+C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\pokemon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\pokemon.AssemblyInfoInputs.cache
+C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\pokemon.AssemblyInfo.cs
+C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\pokemon.csproj.CoreCompileInputs.cache
+C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\pokemon.dll
+C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\refint\pokemon.dll
+C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\pokemon.pdb
+C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\pokemon.genruntimeconfig.cache
+C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\ref\pokemon.dll
