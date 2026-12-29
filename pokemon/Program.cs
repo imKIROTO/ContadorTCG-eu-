@@ -6,8 +6,11 @@ while (pikachu.PsAtual > 0)
     string? entrada = Console.ReadLine();
     if (int.TryParse(entrada, out int dano))
     {
-        pikachu.ReceberDano(dano);
-        pikachu.Consultar();
+        if (pikachu.ReceberDano(dano))
+        {
+            pikachu.Consultar();
+        } 
+        
     }
     else
     {

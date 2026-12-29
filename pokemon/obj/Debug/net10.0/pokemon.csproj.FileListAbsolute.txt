@@ -12,3 +12,4 @@ C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\refint\pokemon.dll
 C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\pokemon.pdb
 C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\pokemon.genruntimeconfig.cache
 C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\ref\pokemon.dll
+C:\Users\Gabi\Documents\pokemon\pokemon\obj\Debug\net10.0\pokemon.sourcelink.json
